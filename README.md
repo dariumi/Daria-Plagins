@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/dariumi/Daria-Plugins/main/assets/logo.png" alt="DARIA Plugins" width="150"/>
-</p>
 
 <h1 align="center">🧩 DARIA Plugins</h1>
 
